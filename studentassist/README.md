@@ -42,8 +42,8 @@ project-root/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone **https://github.com/harikakota04/student-assist**
+cd student-assist
 ```
 
 ### 2. Create and Activate a Virtual Environment
